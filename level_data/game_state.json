@@ -1,0 +1,69 @@
+{
+    "player_status": {
+        "stats": {
+            "speed": 6,
+            "might": 2,
+            "sanity": 6,
+            "knowledge": 2
+        },
+        "health": {
+            "current": 80,
+            "max": 100
+        },
+        "active_debuffs": []
+    },
+    "inventory": {
+        "omens": [
+            "Eclipse_Mirror",
+            "Eclipse_Mirror",
+            "Rahu_Fang",
+            "Selenite_Skull",
+            "Tidelock_Astrolabe",
+            "Wolves_Bane_Amulet",
+            "Tidelock_Astrolabe"
+        ],
+        "items": [
+            "Warding_Salt",
+            "Warding_Salt",
+            "Warding_Salt",
+            "Warding_Salt",
+            "Shadow_Cloak"
+        ],
+        "total_omen_count": 7
+    },
+    "spatial_memory": {
+        "total_rooms_spawned": 19,
+        "grid_layout": {
+            "0,0": "Origin_Foyer",
+            "1,0": "Void_Sanctum",
+            "2,0": "Bone_Reliquary",
+            "2,1": "Fungal_Conservatory",
+            "3,1": "Void_Sanctum",
+            "4,1": "Spore_Atrium",
+            "4,0": "Sanguine_Kitchen",
+            "4,-1": "Spore_Atrium",
+            "3,-1": "Fungal_Conservatory",
+            "2,-1": "Bone_Reliquary",
+            "2,-2": "Void_Sanctum",
+            "2,-3": "Spore_Atrium",
+            "1,-3": "Fungal_Conservatory",
+            "1,-4": "Sanguine_Kitchen",
+            "1,-5": "Crimson_Vestibule",
+            "0,-5": "Crimson_Vestibule",
+            "0,-6": "Lunar_Observatory",
+            "-1,-6": "Bone_Reliquary",
+            "-2,-6": "Lunar_Observatory"
+        },
+        "player_transform": {
+            "x": -35.298065185546875,
+            "y": 0.001000046730041504,
+            "z": -120.04676055908203
+        }
+    },
+    "haunt_execution": {
+        "triggered_omen": "Tidelock_Astrolabe",
+        "haunt_id": 13,
+        "traitor_flag": false,
+        "haunt_name": "Astrolabe Paradox"
+    }
+}
